@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "My father's funeral livestream covered his eulogy with a life-insurance ad I couldn't skip for five seconds.";
+  "The obituary site autocorrected my father's name, then charged $12 to fix the typo it made.";
 
 // The gate counts Unicode code points, so spread the string instead of
 // trusting .length (which counts UTF-16 code units).
